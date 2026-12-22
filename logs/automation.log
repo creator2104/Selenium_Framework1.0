@@ -1,0 +1,475 @@
+02:04:29.041 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+02:04:29.053 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+02:04:29.054 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+02:04:29.054 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+02:04:29.059 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+02:04:29.059 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+02:04:29.066 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+02:04:29.067 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+02:04:29.074 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+02:04:29.074 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+02:04:29.074 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+02:04:29.074 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+02:04:29.077 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+02:04:29.078 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 1 ms.
+02:04:29.081 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+02:04:29.081 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+02:04:29.081 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+02:04:29.081 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+02:04:29.102 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\BAPS\AppData\Local\Temp\testng-eclipse--1569232054\testng-customsuite.xml
+
+02:04:29.144 [main] INFO  org.testng.internal.Utils - [Utils] DynamicGraphHelper.createDynamicGraph() took 8 ms.
+02:04:29.631 [main] INFO  org.testng.internal.Utils - [TestNG] Time taken by org.testng.reporters.jq.Main@3f390d63: 214 ms
+02:04:29.693 [main] INFO  org.testng.internal.Utils - [TestNG] Time taken by org.testng.reporters.FailedReporter@4795ded0: 62 ms
+02:04:29.788 [main] INFO  org.testng.internal.Utils - [TestNG] Time taken by org.testng.reporters.XMLReporter@57ac5227: 95 ms
+02:04:29.848 [main] INFO  org.testng.internal.Utils - [TestNG] Time taken by org.testng.reporters.EmailableReporter2@7ec3394b: 59 ms
+02:04:29.903 [main] INFO  org.testng.internal.Utils - [TestNG] Time taken by org.testng.reporters.JUnitReportReporter@4351c8c3: 54 ms
+02:04:29.903 [main] INFO  org.testng.internal.Utils - [TestNG] Time taken by org.testng.internal.ExitCodeListener@3381b4fc: 0 ms
+02:08:27.154 [main] DEBUG org.testng.TestNG - suiteXmlPath: "C:\Users\BAPS\AppData\Local\Temp\testng-eclipse-434892674\testng-customsuite.xml"
+02:08:27.807 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 2 ms.
+02:08:27.818 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 6 ms.
+02:08:27.823 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+02:08:27.823 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+02:08:27.826 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+02:08:27.827 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+02:08:27.828 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+02:08:27.829 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+02:08:27.843 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 8 ms.
+02:08:27.872 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 28 ms.
+02:08:27.875 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+02:08:27.876 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+02:08:27.878 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+02:08:27.879 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+02:08:27.880 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+02:08:27.880 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+02:08:27.886 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+02:08:27.887 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+02:08:27.888 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+02:08:27.888 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+02:08:27.895 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+02:08:27.895 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+02:08:27.896 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+02:08:27.896 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+02:08:27.899 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 1 ms.
+02:08:27.900 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+02:08:27.904 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+02:08:27.904 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+02:08:27.904 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+02:08:27.904 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+02:08:27.926 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\BAPS\AppData\Local\Temp\testng-eclipse-434892674\testng-customsuite.xml
+
+02:08:27.972 [main] INFO  org.testng.internal.Utils - [Utils] DynamicGraphHelper.createDynamicGraph() took 8 ms.
+02:08:28.648 [main] INFO  org.testng.internal.Utils - [TestNG] Time taken by org.testng.reporters.jq.Main@3f390d63: 398 ms
+02:08:28.699 [main] INFO  org.testng.internal.Utils - [TestNG] Time taken by org.testng.reporters.FailedReporter@4795ded0: 51 ms
+02:08:28.737 [main] INFO  org.testng.internal.Utils - [TestNG] Time taken by org.testng.reporters.XMLReporter@57ac5227: 38 ms
+02:08:28.765 [main] INFO  org.testng.internal.Utils - [TestNG] Time taken by org.testng.reporters.EmailableReporter2@7ec3394b: 27 ms
+02:08:28.782 [main] INFO  org.testng.internal.Utils - [TestNG] Time taken by org.testng.reporters.JUnitReportReporter@278bb07e: 16 ms
+02:08:28.782 [main] INFO  org.testng.internal.Utils - [TestNG] Time taken by org.testng.internal.ExitCodeListener@4351c8c3: 0 ms
+01:56:17.038 [main] DEBUG org.testng.TestNG - suiteXmlPath: "C:\coding\Selenium_QA\Opencart\master.xml"
+01:56:17.653 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\coding\Selenium_QA\Opencart\master.xml
+
+01:56:54.563 [main] DEBUG org.testng.TestNG - suiteXmlPath: "C:\coding\Selenium_QA\Opencart\master.xml"
+01:56:55.107 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\coding\Selenium_QA\Opencart\master.xml
+
+01:57:59.077 [main] INFO  testCases.TC002_LoginTest - *****Starting TC002_LoginTest testcase******
+01:58:06.378 [main] INFO  testCases.TC002_LoginTest - *****Finished TC002_LoginTest testcase******
+01:59:43.366 [main] INFO  testCases.TC002_LoginTest - *****Starting TC002_LoginTest testcase******
+01:59:46.925 [main] INFO  testCases.TC002_LoginTest - *****Finished TC002_LoginTest testcase******
+04:45:28.560 [main] DEBUG org.testng.TestNG - suiteXmlPath: "C:\coding\Selenium_QA\Opencart\master.xml"
+04:45:29.286 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\coding\Selenium_QA\Opencart\master.xml
+
+04:45:37.146 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+04:45:37.152 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+04:45:37.156 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+04:45:38.075 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+04:45:38.077 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+04:45:38.080 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+04:45:38.135 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+04:45:38.137 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+04:45:38.139 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+04:45:38.202 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+04:45:38.204 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+04:45:38.207 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+04:45:38.244 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+04:45:38.246 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+04:45:38.248 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+04:45:38.284 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+04:45:38.286 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+04:45:38.288 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+04:45:38.323 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+04:45:38.324 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+04:45:38.326 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+04:45:38.367 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+04:45:38.368 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+04:45:38.370 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+04:45:38.402 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+04:45:38.403 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+04:45:38.405 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+04:45:38.442 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+04:45:38.443 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+04:45:38.444 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+04:45:38.479 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+04:45:38.481 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+04:45:38.482 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+04:45:38.512 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+04:45:38.513 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+04:45:38.514 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+04:45:38.542 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+04:45:38.544 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+04:45:38.545 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+04:45:38.577 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+04:45:38.579 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+04:45:38.580 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+04:45:38.609 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+04:45:38.611 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+04:45:38.612 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+04:45:38.640 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+04:45:38.641 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+04:45:38.643 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+04:45:38.678 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+04:45:38.680 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+04:45:38.681 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+04:45:38.707 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+04:45:38.709 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+04:45:38.710 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+04:45:38.737 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+04:45:38.738 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+04:45:38.739 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+04:45:38.767 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+04:45:38.768 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+04:45:38.768 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+04:45:38.823 [main] INFO  testCases.TC003_LoginDDT - *****Started TC003_LoginTest testcase******
+04:45:43.517 [main] INFO  testCases.TC003_LoginDDT - *****Finished TC003_LoginDataDriven testcase******
+04:45:43.540 [main] INFO  testCases.TC003_LoginDDT - *****Started TC003_LoginTest testcase******
+04:45:56.911 [main] INFO  testCases.TC003_LoginDDT - *****Started TC003_LoginTest testcase******
+04:46:11.531 [main] INFO  testCases.TC003_LoginDDT - *****Started TC003_LoginTest testcase******
+04:46:15.246 [main] INFO  testCases.TC003_LoginDDT - *****Finished TC003_LoginDataDriven testcase******
+04:46:15.260 [main] INFO  testCases.TC003_LoginDDT - *****Started TC003_LoginTest testcase******
+04:46:26.228 [main] INFO  testCases.TC003_LoginDDT - *****Started TC003_LoginTest testcase******
+03:33:04.567 [main] DEBUG org.testng.TestNG - suiteXmlPath: "C:\coding\Selenium_QA\Opencart\grouping.xml"
+03:33:09.841 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\coding\Selenium_QA\Opencart\grouping.xml
+
+03:33:42.438 [main] DEBUG org.testng.TestNG - suiteXmlPath: "C:\coding\Selenium_QA\Opencart\grouping.xml"
+03:33:43.157 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\coding\Selenium_QA\Opencart\grouping.xml
+
+03:36:54.208 [main] DEBUG org.testng.TestNG - suiteXmlPath: "C:\coding\Selenium_QA\Opencart\grouping.xml"
+03:36:55.024 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\coding\Selenium_QA\Opencart\grouping.xml
+
+03:37:06.716 [main] INFO  testCases.TC002_LoginTest - *****Starting TC002_LoginTest testcase******
+03:37:11.156 [main] INFO  testCases.TC002_LoginTest - *****Finished TC002_LoginTest testcase******
+05:21:09.503 [main] DEBUG org.testng.TestNG - suiteXmlPath: "C:\coding\Selenium_QA\Opencart\master.xml"
+05:21:13.605 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\coding\Selenium_QA\Opencart\master.xml
+
+05:22:42.773 [main] DEBUG org.testng.TestNG - suiteXmlPath: "C:\coding\Selenium_QA\Opencart\master.xml"
+05:22:43.588 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\coding\Selenium_QA\Opencart\master.xml
+
+05:22:57.920 [main] INFO  testCases.TC001_AccountRegistrationTest - *** Starting TC001_AccountRegistrationTest ***
+05:22:58.280 [main] INFO  testCases.TC001_AccountRegistrationTest - Clicked on MyAccount Link
+05:23:00.251 [main] INFO  testCases.TC001_AccountRegistrationTest - Clicked on Register link
+05:23:00.256 [main] INFO  testCases.TC001_AccountRegistrationTest - Providing customer details.. 
+05:23:06.407 [main] INFO  testCases.TC001_AccountRegistrationTest - Validating expected message..
+05:23:06.476 [main] ERROR testCases.TC001_AccountRegistrationTest - Test failed
+05:23:06.476 [main] DEBUG testCases.TC001_AccountRegistrationTest - Debug logs
+05:24:21.739 [main] DEBUG org.testng.TestNG - suiteXmlPath: "C:\coding\Selenium_QA\Opencart\master.xml"
+05:24:23.132 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\coding\Selenium_QA\Opencart\master.xml
+
+05:24:32.896 [main] INFO  testCases.TC001_AccountRegistrationTest - *** Starting TC001_AccountRegistrationTest ***
+05:24:33.325 [main] INFO  testCases.TC001_AccountRegistrationTest - Clicked on MyAccount Link
+05:24:35.388 [main] INFO  testCases.TC001_AccountRegistrationTest - Clicked on Register link
+05:24:35.395 [main] INFO  testCases.TC001_AccountRegistrationTest - Providing customer details.. 
+05:24:40.143 [main] INFO  testCases.TC001_AccountRegistrationTest - Validating expected message..
+05:24:40.308 [main] ERROR testCases.TC001_AccountRegistrationTest - Test failed
+05:24:40.308 [main] DEBUG testCases.TC001_AccountRegistrationTest - Debug logs
+05:26:17.430 [main] DEBUG org.testng.TestNG - suiteXmlPath: "C:\coding\Selenium_QA\Opencart\crossBrowserTesting.xml"
+05:26:18.765 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\coding\Selenium_QA\Opencart\crossBrowserTesting.xml
+
+05:26:39.288 [TestNG-tests-1] INFO  testCases.TC001_AccountRegistrationTest - *** Starting TC001_AccountRegistrationTest ***
+05:26:48.252 [TestNG-tests-1] INFO  testCases.TC001_AccountRegistrationTest - Clicked on MyAccount Link
+05:26:48.494 [TestNG-tests-2] INFO  testCases.TC001_AccountRegistrationTest - *** Starting TC001_AccountRegistrationTest ***
+05:26:55.019 [TestNG-tests-2] INFO  testCases.TC001_AccountRegistrationTest - Clicked on MyAccount Link
+05:26:56.480 [TestNG-tests-3] INFO  testCases.TC001_AccountRegistrationTest - *** Starting TC001_AccountRegistrationTest ***
+05:26:56.594 [TestNG-tests-1] INFO  testCases.TC001_AccountRegistrationTest - Clicked on Register link
+05:26:56.599 [TestNG-tests-1] INFO  testCases.TC001_AccountRegistrationTest - Providing customer details.. 
+05:26:56.878 [TestNG-tests-3] INFO  testCases.TC001_AccountRegistrationTest - Clicked on MyAccount Link
+05:27:00.973 [TestNG-tests-2] INFO  testCases.TC001_AccountRegistrationTest - Clicked on Register link
+05:27:00.976 [TestNG-tests-2] INFO  testCases.TC001_AccountRegistrationTest - Providing customer details.. 
+05:27:05.773 [TestNG-tests-1] INFO  testCases.TC001_AccountRegistrationTest - Validating expected message..
+05:27:05.877 [TestNG-tests-1] ERROR testCases.TC001_AccountRegistrationTest - Test failed
+05:27:05.878 [TestNG-tests-1] DEBUG testCases.TC001_AccountRegistrationTest - Debug logs
+05:27:19.754 [TestNG-tests-3] INFO  testCases.TC001_AccountRegistrationTest - Clicked on Register link
+05:27:19.756 [TestNG-tests-3] INFO  testCases.TC001_AccountRegistrationTest - Providing customer details.. 
+05:27:27.140 [TestNG-tests-3] INFO  testCases.TC001_AccountRegistrationTest - Validating expected message..
+05:27:27.317 [TestNG-tests-3] ERROR testCases.TC001_AccountRegistrationTest - Test failed
+05:27:27.317 [TestNG-tests-3] DEBUG testCases.TC001_AccountRegistrationTest - Debug logs
+05:27:45.519 [TestNG-tests-2] INFO  testCases.TC001_AccountRegistrationTest - Validating expected message..
+05:27:47.630 [TestNG-tests-2] ERROR testCases.TC001_AccountRegistrationTest - Test failed
+05:27:47.631 [TestNG-tests-2] DEBUG testCases.TC001_AccountRegistrationTest - Debug logs
+04:45:59.270 [main] DEBUG org.testng.TestNG - suiteXmlPath: "C:\coding\Selenium_QA\Opencart\grid-docker.xml"
+04:46:01.390 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\coding\Selenium_QA\Opencart\grid-docker.xml
+
+04:46:19.760 [main] INFO  testCases.TC001_AccountRegistrationTest - *** Starting TC001_AccountRegistrationTest ***
+04:46:20.333 [main] INFO  testCases.TC001_AccountRegistrationTest - Clicked on MyAccount Link
+04:46:21.926 [main] INFO  testCases.TC001_AccountRegistrationTest - Clicked on Register link
+04:46:21.936 [main] INFO  testCases.TC001_AccountRegistrationTest - Providing customer details.. 
+04:46:26.705 [main] INFO  testCases.TC001_AccountRegistrationTest - Validating expected message..
+04:46:27.498 [main] ERROR testCases.TC001_AccountRegistrationTest - Test failed
+04:46:27.499 [main] DEBUG testCases.TC001_AccountRegistrationTest - Debug logs
+04:51:39.141 [main] DEBUG org.testng.TestNG - suiteXmlPath: "C:\coding\Selenium_QA\Opencart\grid-docker.xml"
+04:51:40.042 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\coding\Selenium_QA\Opencart\grid-docker.xml
+
+04:52:18.010 [main] INFO  testCases.TC001_AccountRegistrationTest - *** Starting TC001_AccountRegistrationTest ***
+04:52:19.642 [main] INFO  testCases.TC001_AccountRegistrationTest - Clicked on MyAccount Link
+04:52:23.293 [main] INFO  testCases.TC001_AccountRegistrationTest - Clicked on Register link
+04:52:23.306 [main] INFO  testCases.TC001_AccountRegistrationTest - Providing customer details.. 
+04:52:34.557 [main] INFO  testCases.TC001_AccountRegistrationTest - Validating expected message..
+04:52:34.835 [main] ERROR testCases.TC001_AccountRegistrationTest - Test failed
+04:52:34.835 [main] DEBUG testCases.TC001_AccountRegistrationTest - Debug logs
+04:52:41.046 [main] INFO  testCases.TC002_LoginTest - *****Starting TC002_LoginTest testcase******
+04:52:48.046 [main] INFO  testCases.TC002_LoginTest - *****Finished TC002_LoginTest testcase******
+04:55:38.336 [main] DEBUG org.testng.TestNG - suiteXmlPath: "C:\coding\Selenium_QA\Opencart\grid-docker.xml"
+04:55:39.316 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\coding\Selenium_QA\Opencart\grid-docker.xml
+
+04:56:00.726 [main] INFO  testCases.TC001_AccountRegistrationTest - *** Starting TC001_AccountRegistrationTest ***
+04:56:02.834 [main] INFO  testCases.TC001_AccountRegistrationTest - Clicked on MyAccount Link
+04:56:08.930 [main] INFO  testCases.TC001_AccountRegistrationTest - Clicked on Register link
+04:56:08.938 [main] INFO  testCases.TC001_AccountRegistrationTest - Providing customer details.. 
+04:56:31.064 [main] INFO  testCases.TC001_AccountRegistrationTest - Validating expected message..
+04:56:32.103 [main] ERROR testCases.TC001_AccountRegistrationTest - Test failed
+04:56:32.105 [main] DEBUG testCases.TC001_AccountRegistrationTest - Debug logs
+04:56:49.317 [main] INFO  testCases.TC002_LoginTest - *****Starting TC002_LoginTest testcase******
+04:56:59.910 [main] INFO  testCases.TC002_LoginTest - *****Finished TC002_LoginTest testcase******
+07:57:40.195 [main] DEBUG org.testng.TestNG - suiteXmlPath: "C:\coding\Selenium_QA\Opencart\crossBrowserTesting.xml"
+07:57:41.169 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\coding\Selenium_QA\Opencart\crossBrowserTesting.xml
+
+08:02:35.274 [main] DEBUG org.testng.TestNG - suiteXmlPath: "C:\coding\Selenium_QA\Opencart\crossBrowserTesting.xml"
+08:02:36.010 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\coding\Selenium_QA\Opencart\crossBrowserTesting.xml
+
+08:02:36.689 [TestNG-tests-3] INFO  testCases.TC001_AccountRegistrationTest - *** Starting TC001_AccountRegistrationTest ***
+08:02:36.772 [TestNG-tests-3] ERROR testCases.TC001_AccountRegistrationTest - Test failed
+08:02:36.772 [TestNG-tests-3] DEBUG testCases.TC001_AccountRegistrationTest - debug logs
+08:05:21.851 [main] DEBUG org.testng.TestNG - suiteXmlPath: "C:\coding\Selenium_QA\Opencart\crossBrowserTesting.xml"
+08:05:22.708 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\coding\Selenium_QA\Opencart\crossBrowserTesting.xml
+
+08:08:27.767 [main] DEBUG org.testng.TestNG - suiteXmlPath: "C:\coding\Selenium_QA\Opencart\crossBrowserTesting.xml"
+08:08:28.619 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\coding\Selenium_QA\Opencart\crossBrowserTesting.xml
+
+08:12:31.253 [main] DEBUG org.testng.TestNG - suiteXmlPath: "C:\coding\Selenium_QA\Opencart\crossBrowserTesting.xml"
+08:12:32.122 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\coding\Selenium_QA\Opencart\crossBrowserTesting.xml
+
+08:13:02.588 [TestNG-tests-3] INFO  testCases.TC001_AccountRegistrationTest - *** Starting TC001_AccountRegistrationTest ***
+08:13:02.662 [TestNG-tests-1] INFO  testCases.TC001_AccountRegistrationTest - *** Starting TC001_AccountRegistrationTest ***
+08:13:02.816 [TestNG-tests-2] INFO  testCases.TC001_AccountRegistrationTest - *** Starting TC001_AccountRegistrationTest ***
+08:13:03.156 [TestNG-tests-1] INFO  testCases.TC001_AccountRegistrationTest - Clicked on MyAccount Link
+08:13:03.405 [TestNG-tests-3] INFO  testCases.TC001_AccountRegistrationTest - Clicked on MyAccount Link
+08:13:03.567 [TestNG-tests-2] INFO  testCases.TC001_AccountRegistrationTest - Clicked on MyAccount Link
+08:13:05.524 [TestNG-tests-1] INFO  testCases.TC001_AccountRegistrationTest - Clicked on Register link
+08:13:05.543 [TestNG-tests-1] INFO  testCases.TC001_AccountRegistrationTest - Providing customer details.. 
+08:13:05.553 [TestNG-tests-3] ERROR testCases.TC001_AccountRegistrationTest - Test failed
+08:13:05.554 [TestNG-tests-3] DEBUG testCases.TC001_AccountRegistrationTest - debug logs
+08:13:05.559 [TestNG-tests-2] ERROR testCases.TC001_AccountRegistrationTest - Test failed
+08:13:05.561 [TestNG-tests-2] DEBUG testCases.TC001_AccountRegistrationTest - debug logs
+08:16:06.388 [TestNG-tests-1] ERROR testCases.TC001_AccountRegistrationTest - Test failed
+08:16:06.389 [TestNG-tests-1] DEBUG testCases.TC001_AccountRegistrationTest - debug logs
+12:35:44.341 [main] DEBUG org.testng.TestNG - suiteXmlPath: "C:\Users\BAPS\AppData\Local\Temp\testng-eclipse-224815392\testng-customsuite.xml"
+12:35:45.116 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 5 ms.
+12:35:45.126 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 3 ms.
+12:35:45.132 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+12:35:45.132 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+12:35:45.133 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+12:35:45.133 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+12:35:45.134 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+12:35:45.135 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+12:35:45.148 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 5 ms.
+12:35:45.171 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 23 ms.
+12:35:45.174 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+12:35:45.175 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 1 ms.
+12:35:45.176 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+12:35:45.176 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+12:35:45.177 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+12:35:45.178 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+12:35:45.181 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+12:35:45.182 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+12:35:45.182 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+12:35:45.183 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+12:35:45.190 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+12:35:45.190 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+12:35:45.190 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+12:35:45.190 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+12:35:45.192 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+12:35:45.192 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+12:35:45.195 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+12:35:45.195 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+12:35:45.195 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+12:35:45.195 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+12:35:45.213 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\BAPS\AppData\Local\Temp\testng-eclipse-224815392\testng-customsuite.xml
+
+12:35:45.254 [main] INFO  org.testng.internal.Utils - [Utils] DynamicGraphHelper.createDynamicGraph() took 11 ms.
+12:35:45.779 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+12:35:45.786 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+12:35:45.790 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+12:35:47.039 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+12:35:47.041 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+12:35:47.043 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+12:35:47.105 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+12:35:47.107 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+12:35:47.110 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+12:35:47.177 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+12:35:47.179 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+12:35:47.181 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+12:35:47.224 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+12:35:47.225 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+12:35:47.227 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+12:35:47.270 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+12:35:47.272 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+12:35:47.274 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+12:35:47.315 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+12:35:47.316 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+12:35:47.319 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+12:35:47.362 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+12:35:47.363 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+12:35:47.366 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+12:35:47.420 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+12:35:47.422 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+12:35:47.428 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+12:35:47.480 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+12:35:47.482 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+12:35:47.483 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+12:35:47.625 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+12:35:47.627 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+12:35:47.628 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+12:35:47.695 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+12:35:47.697 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+12:35:47.698 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+12:35:47.761 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+12:35:47.763 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+12:35:47.764 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+12:35:47.838 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+12:35:47.840 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+12:35:47.843 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+12:35:47.914 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+12:35:47.916 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+12:35:47.921 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+12:35:48.009 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+12:35:48.011 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+12:35:48.012 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+12:35:48.160 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+12:35:48.162 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+12:35:48.163 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+12:35:48.231 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+12:35:48.233 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+12:35:48.240 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+12:35:48.342 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+12:35:48.343 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+12:35:48.345 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+12:35:48.389 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/_rels/workbook.xml.rels
+12:35:48.391 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+12:35:48.392 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection - Parsing relationship: /_rels/.rels
+12:35:49.083 [main] INFO  org.testng.internal.Utils - [TestNG] Time taken by org.testng.reporters.jq.Main@48c4245d: 299 ms
+12:35:49.186 [main] INFO  org.testng.internal.Utils - [TestNG] Time taken by org.testng.reporters.FailedReporter@1bcf67e8: 99 ms
+12:35:49.224 [main] INFO  org.testng.internal.Utils - [TestNG] Time taken by org.testng.reporters.XMLReporter@30331109: 38 ms
+12:35:49.243 [main] INFO  org.testng.internal.Utils - [TestNG] Time taken by org.testng.reporters.EmailableReporter2@20ed3303: 19 ms
+12:35:49.258 [main] INFO  org.testng.internal.Utils - [TestNG] Time taken by org.testng.reporters.JUnitReportReporter@562c877a: 13 ms
+12:35:49.258 [main] INFO  org.testng.internal.Utils - [TestNG] Time taken by org.testng.internal.ExitCodeListener@67001148: 0 ms
+18:01:21.746 [main] DEBUG org.testng.TestNG - suiteXmlPath: "C:\coding\Selenium_QA\Opencart\master.xml"
+18:01:22.851 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\coding\Selenium_QA\Opencart\master.xml
+
+18:01:33.466 [main] INFO  testCases.TC001_AccountRegistrationTest - *** Starting TC001_AccountRegistrationTest ***
+18:01:33.834 [main] INFO  testCases.TC001_AccountRegistrationTest - Clicked on MyAccount Link
+18:01:36.040 [main] INFO  testCases.TC001_AccountRegistrationTest - Clicked on Register link
+18:01:36.047 [main] INFO  testCases.TC001_AccountRegistrationTest - Providing customer details.. 
+18:01:40.700 [main] INFO  testCases.TC001_AccountRegistrationTest - Validating expected message..
+18:01:40.776 [main] ERROR testCases.TC001_AccountRegistrationTest - Test failed
+18:01:40.777 [main] DEBUG testCases.TC001_AccountRegistrationTest - Debug logs
+18:01:47.006 [main] INFO  testCases.TC002_LoginTest - *****Starting TC002_LoginTest testcase******
+18:01:51.875 [main] INFO  testCases.TC002_LoginTest - *****Finished TC002_LoginTest testcase******
+18:04:09.713 [main] DEBUG org.testng.TestNG - suiteXmlPath: "C:\coding\Selenium_QA\Opencart\master.xml"
+18:04:10.502 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\coding\Selenium_QA\Opencart\master.xml
+
+18:04:18.131 [main] INFO  testCases.TC001_AccountRegistrationTest - *** Starting TC001_AccountRegistrationTest ***
+18:04:18.965 [main] INFO  testCases.TC001_AccountRegistrationTest - Clicked on MyAccount Link
+18:04:21.363 [main] INFO  testCases.TC001_AccountRegistrationTest - Clicked on Register link
+18:04:21.373 [main] INFO  testCases.TC001_AccountRegistrationTest - Providing customer details.. 
+18:04:25.942 [main] INFO  testCases.TC001_AccountRegistrationTest - Validating expected message..
+18:04:26.026 [main] INFO  testCases.TC001_AccountRegistrationTest - *** Finished TC001_AccountRegistrationTest ***
+18:04:31.403 [main] INFO  testCases.TC002_LoginTest - *****Starting TC002_LoginTest testcase******
+18:04:36.188 [main] INFO  testCases.TC002_LoginTest - *****Finished TC002_LoginTest testcase******
+18:23:27.298 [main] DEBUG org.testng.TestNG - suiteXmlPath: "C:\coding\Selenium_QA\Opencart\crossBrowserTesting.xml"
+18:23:28.331 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\coding\Selenium_QA\Opencart\crossBrowserTesting.xml
+
+18:23:52.961 [TestNG-tests-2] INFO  testCases.TC001_AccountRegistrationTest - *** Starting TC001_AccountRegistrationTest ***
+18:23:53.222 [TestNG-tests-1] INFO  testCases.TC001_AccountRegistrationTest - *** Starting TC001_AccountRegistrationTest ***
+18:23:54.047 [TestNG-tests-2] INFO  testCases.TC001_AccountRegistrationTest - Clicked on MyAccount Link
+18:23:54.572 [TestNG-tests-1] INFO  testCases.TC001_AccountRegistrationTest - Clicked on MyAccount Link
+18:24:00.804 [TestNG-tests-3] INFO  testCases.TC001_AccountRegistrationTest - *** Starting TC001_AccountRegistrationTest ***
+18:24:01.672 [TestNG-tests-3] INFO  testCases.TC001_AccountRegistrationTest - Clicked on MyAccount Link
+18:24:04.838 [TestNG-tests-2] ERROR testCases.TC001_AccountRegistrationTest - Test failed
+18:24:04.838 [TestNG-tests-2] DEBUG testCases.TC001_AccountRegistrationTest - debug logs
+18:24:15.243 [TestNG-tests-1] ERROR testCases.TC001_AccountRegistrationTest - Test failed
+18:24:15.243 [TestNG-tests-1] DEBUG testCases.TC001_AccountRegistrationTest - debug logs
+18:25:07.981 [TestNG-tests-3] ERROR testCases.TC001_AccountRegistrationTest - Test failed
+18:25:07.981 [TestNG-tests-3] DEBUG testCases.TC001_AccountRegistrationTest - debug logs
+23:03:40.835 [main] DEBUG org.testng.TestNG - suiteXmlPath: "C:\coding\Selenium_QA\Opencart\grid-docker.xml"
+23:04:21.891 [main] DEBUG org.testng.TestNG - suiteXmlPath: "C:\coding\Selenium_QA\Opencart\grid-docker.xml"
+23:05:07.776 [main] DEBUG org.testng.TestNG - suiteXmlPath: "C:\coding\Selenium_QA\Opencart\grid-docker.xml"
+23:05:08.811 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\coding\Selenium_QA\Opencart\grid-docker.xml
+
+23:05:21.892 [main] INFO  testCases.TC001_AccountRegistrationTest - *** Starting TC001_AccountRegistrationTest ***
+23:05:22.337 [main] INFO  testCases.TC001_AccountRegistrationTest - Clicked on MyAccount Link
+23:05:23.638 [main] INFO  testCases.TC001_AccountRegistrationTest - Clicked on Register link
+23:05:23.644 [main] INFO  testCases.TC001_AccountRegistrationTest - Providing customer details.. 
+23:05:27.361 [main] INFO  testCases.TC001_AccountRegistrationTest - Validating expected message..
+23:05:27.454 [main] INFO  testCases.TC001_AccountRegistrationTest - *** Finished TC001_AccountRegistrationTest ***
+23:05:33.783 [main] INFO  testCases.TC002_LoginTest - *****Starting TC002_LoginTest testcase******
+23:05:37.455 [main] INFO  testCases.TC002_LoginTest - *****Finished TC002_LoginTest testcase******
+16:12:46.897 [main] DEBUG org.testng.TestNG - suiteXmlPath: "C:\coding\Selenium_QA\Opencart\master.xml"
+16:12:59.638 [main] INFO  testCases.TC001_AccountRegistrationTest - *** Starting TC001_AccountRegistrationTest ***
+16:12:59.961 [main] INFO  testCases.TC001_AccountRegistrationTest - Clicked on MyAccount Link
+16:13:01.587 [main] INFO  testCases.TC001_AccountRegistrationTest - Clicked on Register link
+16:13:01.596 [main] INFO  testCases.TC001_AccountRegistrationTest - Providing customer details.. 
+16:13:05.170 [main] INFO  testCases.TC001_AccountRegistrationTest - Validating expected message..
+16:13:05.269 [main] INFO  testCases.TC001_AccountRegistrationTest - *** Finished TC001_AccountRegistrationTest ***
+16:13:11.560 [main] INFO  testCases.TC002_LoginTest - *****Starting TC002_LoginTest testcase******
+16:13:15.276 [main] INFO  testCases.TC002_LoginTest - *****Finished TC002_LoginTest testcase******
+17:28:35.836 [main] DEBUG org.testng.TestNG - suiteXmlPath: "C:\coding\Selenium_QA\Opencart\master.xml"
+17:28:47.147 [main] INFO  testCases.TC001_AccountRegistrationTest - *** Starting TC001_AccountRegistrationTest ***
+17:28:47.568 [main] INFO  testCases.TC001_AccountRegistrationTest - Clicked on MyAccount Link
+17:28:50.699 [main] INFO  testCases.TC001_AccountRegistrationTest - Clicked on Register link
+17:28:50.705 [main] INFO  testCases.TC001_AccountRegistrationTest - Providing customer details.. 
+17:28:56.855 [main] INFO  testCases.TC001_AccountRegistrationTest - Validating expected message..
+17:28:56.949 [main] INFO  testCases.TC001_AccountRegistrationTest - *** Finished TC001_AccountRegistrationTest ***
+17:29:03.114 [main] INFO  testCases.TC002_LoginTest - *****Starting TC002_LoginTest testcase******
+17:29:09.241 [main] INFO  testCases.TC002_LoginTest - *****Finished TC002_LoginTest testcase******
+17:37:37.203 [main] DEBUG org.testng.TestNG - suiteXmlPath: "C:\coding\Selenium_QA\Opencart\master.xml"
+17:37:58.592 [main] INFO  testCases.TC001_AccountRegistrationTest - *** Starting TC001_AccountRegistrationTest ***
+17:37:58.834 [main] INFO  testCases.TC001_AccountRegistrationTest - Clicked on MyAccount Link
+17:38:00.706 [main] INFO  testCases.TC001_AccountRegistrationTest - Clicked on Register link
+17:38:00.710 [main] INFO  testCases.TC001_AccountRegistrationTest - Providing customer details.. 
+17:38:05.935 [main] INFO  testCases.TC001_AccountRegistrationTest - Validating expected message..
+17:38:06.017 [main] INFO  testCases.TC001_AccountRegistrationTest - *** Finished TC001_AccountRegistrationTest ***
+17:38:11.685 [main] INFO  testCases.TC002_LoginTest - *****Starting TC002_LoginTest testcase******
+17:38:16.185 [main] INFO  testCases.TC002_LoginTest - *****Finished TC002_LoginTest testcase******
